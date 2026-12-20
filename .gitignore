@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.gradio/
+*.db
+*.mp3
+*.wav
+*.pem
+*.sqlite*
+*vector_db/
+*preprocessed_db/
+output/
+.DS_Store
